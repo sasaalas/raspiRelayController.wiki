@@ -1,5 +1,5 @@
 # 1. Overview
-add description here
+Project raspiRelayController provides executable 'relayController' which uses wiringPi to set relays on and off. Project provides also raspiRelayControllerListener -Python implementation which is a MQTT -listener and will listen topics 'home/garage/airCond' and 'home/garage/setHeating'. raspiRelayControllerListener then calls relayController -executable to set relays on or off.
 
 # 2. Building wiringPiController
 1. Run 'make' inside wiringPiController -folder. This will build relayController -executable
